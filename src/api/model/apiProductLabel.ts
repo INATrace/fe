@@ -109,7 +109,8 @@ export namespace ApiProductLabel {
         EN = 'EN',
         DE = 'DE',
         RW = 'RW',
-        ES = 'ES'
+        ES = 'ES',
+        NE = 'NE'
     }
 
 

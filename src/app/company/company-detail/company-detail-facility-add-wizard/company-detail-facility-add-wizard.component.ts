@@ -230,7 +230,8 @@ export class CompanyDetailFacilityAddWizardComponent implements OnInit {
         { name: this.facilityNameControl.value, language: LanguageEnum.EN },
         { name: this.facilityNameControl.value, language: LanguageEnum.DE },
         { name: this.facilityNameControl.value, language: LanguageEnum.RW },
-        { name: this.facilityNameControl.value, language: LanguageEnum.ES }
+        { name: this.facilityNameControl.value, language: LanguageEnum.ES },
+        { name: this.facilityNameControl.value, language: LanguageEnum.NE }
       ],
       facilityType: this.selectedFacilityType,
       facilityValueChains: this.selectedCompanyValueChainsControl.value,

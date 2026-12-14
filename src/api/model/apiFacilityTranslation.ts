@@ -60,7 +60,8 @@ export namespace ApiFacilityTranslation {
         EN = 'EN',
         DE = 'DE',
         RW = 'RW',
-        ES = 'ES'
+        ES = 'ES',
+        NE = 'NE'
     }
 
 

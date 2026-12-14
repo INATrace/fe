@@ -7,6 +7,7 @@ import { loadTranslations } from '@angular/localize';
 import { LanguageCodeHelper } from './app/language-code-helper';
 
 const languageCode = LanguageCodeHelper.getCurrentLocale();
+document.documentElement.lang = languageCode;
 
 if (environment.production) {
   enableProdMode();

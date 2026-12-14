@@ -475,6 +475,11 @@
             <img src="../../../../../assets/icons/icon-flag--spain.svg" alt="Select ES lang">
             <span>ES</span>
           </div>
+          <div (click)="selectLanguage('NE')"
+            [ngClass]="selectedLanguage === 'NE' ? 'af-translation-language--selected' : ''">
+            <img src="../../../../../assets/icons/icon-flag--nepal.svg" alt="Select NE lang">
+            <span>NE</span>
+          </div>
         </div>
       </div>
     </div>

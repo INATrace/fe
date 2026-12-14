@@ -127,7 +127,8 @@ export namespace ApiCompanyUser {
         EN = 'EN',
         DE = 'DE',
         RW = 'RW',
-        ES = 'ES'
+        ES = 'ES',
+        NE = 'NE'
     }
 
     /**

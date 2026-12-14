@@ -51,6 +51,18 @@ describe('CompanyDetailProcessingActionsDetailComponent translations', () => {
     expect(component.form.valid).toBe(true);
   });
 
+  it('adds an empty optional Nepali translation to an action saved before Nepali existed', () => {
+    const component = createComponent([
+      translation('EN', 'Drying', 'Dry the coffee beans'),
+      translation('DE'), translation('RW'), translation('ES')
+    ]);
+    const nepali = translationControl(component, 'NE');
+
+    expect(nepali.value).toEqual({ language: 'NE', name: '', description: '' });
+    expect(nepali.valid).toBe(true);
+    expect(component.form.valid).toBe(true);
+  });
+
   it('shows the English translation when a save is blocked by missing English fields', async () => {
     const component = createComponent([translation('EN')]);
     component.selectedLanguage = 'DE';

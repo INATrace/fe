@@ -4,6 +4,7 @@ import { HTTP_INTERCEPTORS, provideHttpClient, withInterceptorsFromDi, withXhr }
 import localeDe from '@angular/common/locales/de';
 import localeRw from '@angular/common/locales/rw';
 import localeEs from '@angular/common/locales/es';
+import localeNe from '@angular/common/locales/ne';
 import { LOCALE_ID, NgModule, provideZoneChangeDetection } from '@angular/core';
 import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 import { GoogleMapsModule } from '@angular/google-maps';
@@ -88,6 +89,7 @@ import { GuidedTourSuccessModalComponent } from './user/self-onboarding-checklis
 registerLocaleData(localeDe);
 registerLocaleData(localeRw);
 registerLocaleData(localeEs);
+registerLocaleData(localeNe);
 
 export function getConfiguration(): Configuration {
   return new Configuration({

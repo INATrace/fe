@@ -41,7 +41,7 @@ npm run dev                  # dev server on :4200, /api proxied to the backend 
 - User-facing text is translated with Angular i18n (`i18n` attributes in templates,
   `$localize` in code), each with an explicit id (`i18n="@@area.thing.label"`) named
   like the ones around it. The catalogues are in `src/assets/locale/` (`en`, `de`,
-  `es`, `rw`), and `npm run extract-i18n-generate-translations` refreshes them.
+  `es`, `ne`, `rw`), and `npm run extract-i18n-generate-translations` refreshes them.
 - Runtime settings reach the app through `window.env`: the image fills
   `src/assets/env.template.js` from environment variables at start, and
   `src/environments/environment*.ts` read it. A new setting needs both, plus its row in

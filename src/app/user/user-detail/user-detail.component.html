@@ -94,6 +94,9 @@
                         @if (this.userProfileForm.get('language').value === 'ES') {
                           <img src="../../../assets/icons/icon-flag--spain.svg" alt="Select ES lang">
                         }
+                        @if (this.userProfileForm.get('language').value === 'NE') {
+                          <img src="../../../assets/icons/icon-flag--nepal.svg" alt="Select NE lang">
+                        }
                         <span>{{this.userProfileForm.get('language').value}}</span>
                       </div>
                     </div>
@@ -125,6 +128,12 @@
                         <div (click)="selectLanguage('ES')">
                           <img alt="" src="../../../assets/icons/icon-flag--spain.svg">
                           <span>ES</span>
+                        </div>
+                      }
+                      @if (this.userProfileForm.get('language').value !== 'NE') {
+                        <div (click)="selectLanguage('NE')">
+                          <img alt="" src="../../../assets/icons/icon-flag--nepal.svg">
+                          <span>NE</span>
                         </div>
                       }
                     </div>

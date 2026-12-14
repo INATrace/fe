@@ -223,7 +223,8 @@ export namespace ApiProcessingAction {
         EN = 'EN',
         DE = 'DE',
         RW = 'RW',
-        ES = 'ES'
+        ES = 'ES',
+        NE = 'NE'
     }
 
     /**

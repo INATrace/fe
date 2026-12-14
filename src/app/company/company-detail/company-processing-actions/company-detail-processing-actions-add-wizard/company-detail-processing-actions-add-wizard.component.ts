@@ -273,6 +273,7 @@ export class CompanyDetailProcessingActionsAddWizardComponent implements OnInit 
         { name: this.procActionNameControl.value, description: "", language: LanguageEnum.DE },
         { name: this.procActionNameControl.value, description: "", language: LanguageEnum.RW },
         { name: this.procActionNameControl.value, description: "", language: LanguageEnum.ES },
+        { name: this.procActionNameControl.value, description: "", language: LanguageEnum.NE },
       ],
       prefix: this.procActionLOTNameControl.value,
       valueChains: this.selectedCompanyValueChainsControl.value,

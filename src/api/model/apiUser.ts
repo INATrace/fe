@@ -119,7 +119,8 @@ export namespace ApiUser {
         EN = 'EN',
         DE = 'DE',
         RW = 'RW',
-        ES = 'ES'
+        ES = 'ES',
+        NE = 'NE'
     }
 
 

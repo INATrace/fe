@@ -76,7 +76,7 @@ export class CompanyDetailProcessingActionsDetailComponent extends CompanyDetail
   valueChains: ApiValueChain[] = [];
   selectedCompanyValueChainsControl = new UntypedFormControl(null, [ListNotEmptyValidator()]);
 
-  languages = ['EN', 'DE', 'RW', 'ES'];
+  languages = ['EN', 'DE', 'RW', 'ES', 'NE'];
   selectedLanguage = 'EN';
   faTimes = faTimes;
 

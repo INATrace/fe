@@ -8,6 +8,8 @@
 @import 'scss/pathway-gothic-one-regular';
 
 @import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600&display=swap");
+// Devanagari fallback for Nepali; only downloaded when Devanagari text is shown
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@300;400;500;600;700&display=swap");
 
 html {
   height: 100%;
@@ -16,7 +18,7 @@ html {
 body {
   height: 100%;
   margin: 0;
-  font-family: 'Open Sans', sans-serif;
+  font-family: 'Open Sans', 'Noto Sans Devanagari', sans-serif;
   font-size: 1rem; //16px
   font-weight: 400;
   line-height: 1.563; //25px
@@ -276,7 +278,7 @@ button.btn, a.btn {
   background-color: $theme-primary;
   font-size: 1rem;
   line-height: 25px;
-  font-family: 'Open Sans', sans-serif;
+  font-family: 'Open Sans', 'Noto Sans Devanagari', sans-serif;
   font-weight: normal;
   letter-spacing: 0.46px;
   transition: none;   // overriding fom tmp.css transition:color .15s ease-in-out,background-color .15s ease-in-out,border-color .15s ease-in-out,box-shadow .15s ease-in-out
@@ -3011,7 +3013,7 @@ $af-b2c-arrows: 24px;
 //@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Ubuntu:wght@700&display=swap');
-$af-b2c-font-family: 'Open Sans', sans-serif;
+$af-b2c-font-family: 'Open Sans', 'Noto Sans Devanagari', sans-serif;
 
 .af-b2c {
   &-wrapper {

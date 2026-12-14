@@ -103,7 +103,8 @@ export namespace ApiProductSettings {
         EN = 'EN',
         DE = 'DE',
         RW = 'RW',
-        ES = 'ES'
+        ES = 'ES',
+        NE = 'NE'
     }
 
 

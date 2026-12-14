@@ -38,6 +38,11 @@
             <img src="../../../assets/icons/icon-flag--spain.svg" alt="Select ES lang">
             <span>ES</span>
           </div>
+          <div (click)="selectLanguage(languageEnum.NE)"
+            [ngClass]="selectedLanguage === languageEnum.NE ? 'af-translation-language--selected' : ''">
+            <img src="../../../assets/icons/icon-flag--nepal.svg" alt="Select NE lang">
+            <span>NE</span>
+          </div>
         </div>
         <div class="spacer-title-section"></div>
         @for (translation of this.form.get('translations')['controls']; track translation; let i = $index) {
@@ -179,6 +184,11 @@
             [ngClass]="selectedLanguage === languageEnum.ES ? 'af-translation-language--selected' : ''">
             <img src="../../../assets/icons/icon-flag--spain.svg" alt="Select ES lang">
             <span>ES</span>
+          </div>
+          <div (click)="selectLanguage(languageEnum.NE)"
+            [ngClass]="selectedLanguage === languageEnum.NE ? 'af-translation-language--selected' : ''">
+            <img src="../../../assets/icons/icon-flag--nepal.svg" alt="Select NE lang">
+            <span>NE</span>
           </div>
         </div>
         <div class="spacer-title-section"></div>
@@ -340,6 +350,11 @@
             <img src="../../../assets/icons/icon-flag--spain.svg" alt="Select ES lang">
             <span>ES</span>
           </div>
+          <div (click)="selectLanguage(languageEnum.NE)"
+            [ngClass]="selectedLanguage === languageEnum.NE ? 'af-translation-language--selected' : ''">
+            <img src="../../../assets/icons/icon-flag--nepal.svg" alt="Select NE lang">
+            <span>NE</span>
+          </div>
         </div>
         <div class="spacer-title-section"></div>
         @for (translation of this.form.get('translations')['controls']; track translation; let i = $index) {
@@ -435,6 +450,11 @@
             [ngClass]="selectedLanguage === languageEnum.ES ? 'af-translation-language--selected' : ''">
             <img src="../../../assets/icons/icon-flag--spain.svg" alt="Select ES lang">
             <span>ES</span>
+          </div>
+          <div (click)="selectLanguage(languageEnum.NE)"
+            [ngClass]="selectedLanguage === languageEnum.NE ? 'af-translation-language--selected' : ''">
+            <img src="../../../assets/icons/icon-flag--nepal.svg" alt="Select NE lang">
+            <span>NE</span>
           </div>
         </div>
         <div class="spacer-title-section"></div>

@@ -61,7 +61,7 @@ export class CompanyDetailFacilityAddComponent implements OnInit, OnDestroy {
 
   faTimes = faTimes;
 
-  languages = [LanguageEnum.EN, LanguageEnum.DE, LanguageEnum.RW, LanguageEnum.ES];
+  languages = [LanguageEnum.EN, LanguageEnum.DE, LanguageEnum.RW, LanguageEnum.ES, LanguageEnum.NE];
   selectedLanguage = LanguageEnum.EN;
 
   private valueChainSubs: Subscription;
